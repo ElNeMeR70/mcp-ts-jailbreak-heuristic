@@ -1,0 +1,9 @@
+{
+  "name": "@elnemer/mcp-ts-jailbreak-heuristic",
+  "version": "1.0.0",
+  "description": "Fast edge pre-filter scoring adversarial jailbreak and base64-smuggled prompts.",
+  "type": "module",
+  "main": "index.mjs",
+  "scripts": { "test": "node --test" },
+  "license": "MIT"
+}
